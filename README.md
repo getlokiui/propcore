@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **This repository has moved to [Klammertime/propcore](https://github.com/Klammertime/propcore).**
+> This copy is no longer maintained. Use the new repo for the latest code, issues and pull requests.
+> The docs and registry are at [propcore.dev](https://propcore.dev).
+
 # Propcore
 
 **Neo-constructivist components for React**
